@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SantWeb Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="admin-body">
+  <header class="admin-top">
+    <a class="brand" href="index.html"><span class="brand-mark">S</span>SantWeb Admin</a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><span></span></button>
+  </header>
+  <main class="admin-layout">
+    <section class="admin-cards">
+      <article><span>Total leads</span><strong id="leadCount">0</strong></article>
+      <article><span>Total projects</span><strong id="projectCount">0</strong></article>
+      <article><span>Conversion engine</span><strong>Live</strong></article>
+    </section>
+    <section class="admin-panel">
+      <h1>Add Project</h1>
+      <form id="projectForm" class="admin-form">
+        <input name="title" placeholder="Project title" required>
+        <input name="category" placeholder="Category" required>
+        <input name="image_url" placeholder="Image URL" required>
+        <input name="live_url" placeholder="Live URL">
+        <input name="technologies" placeholder="Technologies, comma separated">
+        <textarea name="description" placeholder="Description" required></textarea>
+        <button class="btn btn-primary" type="submit">Add Project</button>
+        <p id="adminStatus"></p>
+      </form>
+    </section>
+    <section class="admin-panel">
+      <h2>Projects</h2>
+      <div class="table-wrap"><table><thead><tr><th>Title</th><th>Category</th><th>Action</th></tr></thead><tbody id="adminProjects"></tbody></table></div>
+    </section>
+    <section class="admin-panel">
+      <h2>Contact Submissions</h2>
+      <div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Project</th><th>Budget</th></tr></thead><tbody id="adminContacts"></tbody></table></div>
+    </section>
+  </main>
+  <script src="js/theme.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

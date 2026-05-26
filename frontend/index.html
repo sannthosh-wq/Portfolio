@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SantWeb | Websites that grow businesses</title>
+  <meta name="theme-color" content="#05060a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="loader" id="loader"><span>SantWeb</span></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="nav-shell" id="navbar">
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#home" class="brand"><span class="brand-mark">S</span>SantWeb</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Projects</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+        <a href="admin.html">Admin</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><span></span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro-profile-hero section">
+      <div class="hero-bg"><span></span><span></span><span></span></div>
+      <div class="hero-grid"></div>
+      <div class="container intro-profile-inner">
+        <div class="intro-profile-copy">
+          <p class="eyebrow reveal">Santhosh Portfolio</p>
+          <h1 class="intro-profile-title reveal">Santhosh</h1>
+          <h2 class="intro-profile-role reveal">Full Stack Developer & Freelancer</h2>
+          <p class="intro-profile-text reveal">I build modern, scalable, and responsive web applications with polished interfaces, reliable FastAPI backends, and PostgreSQL-powered workflows.</p>
+
+          <div class="intro-tech-stack reveal" aria-label="Tech stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>FastAPI</span>
+            <span>PostgreSQL</span>
+          </div>
+
+          <article class="intro-project-card reveal">
+            <small>Featured Project</small>
+            <h3>Employee Management System</h3>
+            <p>A complete web application that manages employees from joining to resignation.</p>
+          </article>
+        </div>
+
+        <div class="intro-profile-visual reveal">
+          <img class="intro-profile-image" src="assets/images/profile.jpg" alt="Santhosh profile photo">
+          <div class="intro-profile-badge">Full Stack Craft</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero section" id="home">
+      <div class="hero-bg"><span></span><span></span><span></span></div>
+      <div class="hero-grid"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow reveal">Premium web agency for ambitious brands</p>
+        <h1 class="hero-title reveal">Websites that <span>grow businesses</span></h1>
+        <p class="hero-copy reveal">SantWeb designs fast, cinematic, conversion-focused websites for startups, local businesses, founders, and modern service brands.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary magnetic" href="#portfolio">View Projects</a>
+          <a class="btn btn-secondary magnetic" href="#contact">Book a Call</a>
+        </div>
+        <div class="stats reveal">
+          <article><strong data-count="42">0</strong><span>Projects shipped</span></article>
+          <article><strong data-count="18">0</strong><span>Business niches</span></article>
+          <article><strong data-count="96">0</strong><span>Performance score</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="trusted section-tight">
+      <div class="marquee">
+        <div class="marquee-track">
+          <span>Nova Retail</span><span>Aurum Foods</span><span>Metro Clinics</span><span>LaunchStack</span><span>Prime Realty</span><span>Elevate Studio</span>
+          <span>Nova Retail</span><span>Aurum Foods</span><span>Metro Clinics</span><span>LaunchStack</span><span>Prime Realty</span><span>Elevate Studio</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">What we build</p><h2>Premium digital systems that sell while you sleep.</h2></div>
+        <div class="service-grid">
+          <article class="glass-card reveal"><i>01</i><h3>Portfolio Websites</h3><p>Personal brands and studios presented with authority, polish, and trust.</p></article>
+          <article class="glass-card reveal"><i>02</i><h3>Business Websites</h3><p>Local business websites engineered for leads, calls, bookings, and sales.</p></article>
+          <article class="glass-card reveal"><i>03</i><h3>Landing Pages</h3><p>Sharp one-page funnels for campaigns, launches, ads, and waitlists.</p></article>
+          <article class="glass-card reveal"><i>04</i><h3>Admin Dashboards</h3><p>Clean internal tools with secure backends and database-powered workflows.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section portfolio" id="portfolio">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Selected work</p><h2>Cinematic project cards for premium proof.</h2></div>
+        <div class="filters reveal" id="filters">
+          <button class="active" data-filter="all">All</button><button data-filter="Business">Business</button><button data-filter="Restaurant">Restaurant</button><button data-filter="Real Estate">Real Estate</button><button data-filter="Startup">Startup</button><button data-filter="Agency">Agency</button>
+        </div>
+        <div class="project-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <section class="section why">
+      <div class="container split">
+        <div class="section-head reveal"><p class="eyebrow">Why SantWeb</p><h2>Built like a product. Sold like a premium brand.</h2></div>
+        <div class="feature-grid">
+          <article class="feature reveal">Lightning Fast</article><article class="feature reveal">Conversion Focused</article><article class="feature reveal">Mobile First</article><article class="feature reveal">Premium UI/UX</article><article class="feature reveal">Fast Delivery</article><article class="feature reveal">Secure Backend</article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Process</p><h2>A focused path from idea to launch.</h2></div>
+        <div class="timeline">
+          <article class="reveal"><span>01</span><h3>Discussion</h3><p>We define goals, audience, market, and conversion path.</p></article>
+          <article class="reveal"><span>02</span><h3>Planning</h3><p>Structure, content flow, and technical scope.</p></article>
+          <article class="reveal"><span>03</span><h3>Design</h3><p>Premium visuals, motion direction, and responsive layouts.</p></article>
+          <article class="reveal"><span>04</span><h3>Development</h3><p>Clean frontend, FastAPI backend, database, and integrations.</p></article>
+          <article class="reveal"><span>05</span><h3>Launch</h3><p>Performance checks, deployment, and handoff.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Pricing</p><h2>Premium full-stack websites for serious growth.</h2></div>
+        <div class="pricing-grid pricing-grid-two">
+          <article class="price-card pricing-plan reveal">
+            <div class="plan-top">
+              <span class="plan-kicker">Single Page</span>
+              <h3>Landing Page</h3>
+              <strong>₹2,999+</strong>
+              <p>Perfect for single-page websites, promotions, startups, and personal brands.</p>
+            </div>
+            <ul class="plan-features">
+              <li>1 Responsive Page</li>
+              <li>Modern UI Design</li>
+              <li>Mobile Optimized</li>
+              <li>Contact Section</li>
+              <li>Fast Loading</li>
+              <li>Deployment Support</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary plan-cta">Get Started</a>
+          </article>
+
+          <article class="price-card pricing-plan reveal">
+            <div class="plan-top">
+              <span class="plan-kicker">Launch Ready</span>
+              <h3>Starter</h3>
+              <strong>₹7,999+</strong>
+              <p>For portfolios, landing pages, and small business websites.</p>
+            </div>
+            <ul class="plan-features">
+              <li>Responsive Design</li>
+              <li>3-5 Pages</li>
+              <li>Contact Form</li>
+              <li>Basic SEO</li>
+              <li>Mobile Optimized</li>
+              <li>Deployment Support</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary plan-cta">Get Started</a>
+          </article>
+
+          <article class="price-card pricing-plan popular reveal">
+            <b>Most Popular</b>
+            <div class="plan-top">
+              <span class="plan-kicker">Full Stack</span>
+              <h3>Business</h3>
+              <strong>₹19,999+</strong>
+              <p>For professional business websites with backend support.</p>
+            </div>
+            <ul class="plan-features">
+              <li>Everything in Starter</li>
+              <li>FastAPI Backend</li>
+              <li>PostgreSQL Database</li>
+              <li>Authentication/Login</li>
+              <li>Admin Dashboard</li>
+              <li>API Integration</li>
+              <li>Deployment Support</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary plan-cta">Get Started</a>
+          </article>
+        </div>
+        <p class="pricing-note reveal">Final pricing may vary based on customization and project complexity.</p>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Client words</p><h2>Calm confidence, measurable outcomes.</h2></div>
+        <div class="testimonial-card reveal" id="testimonialCard"></div>
+      </div>
+    </section>
+
+    <section class="section profile-about">
+      <div class="container profile-about-grid reveal">
+        <div class="profile-visual">
+          <img class="profile-image" src="assets/images/profile.jpg" alt="Santhosh profile photo">
+          <div class="profile-chip">Full Stack Developer</div>
+        </div>
+        <div class="profile-content">
+          <p class="eyebrow">About SantWeb</p>
+          <h2>SantWeb</h2>
+          <h3>Full Stack Developer & Freelancer</h3>
+          <p>I build modern, scalable, and responsive web applications with clean interfaces, reliable backends, and database-driven workflows for brands that need a professional digital presence.</p>
+
+          <div class="tech-stack" aria-label="Tech stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>FastAPI</span>
+            <span>PostgreSQL</span>
+          </div>
+
+          <article class="featured-project-card">
+            <small>Featured Project</small>
+            <h4>Employee Management System</h4>
+            <p>A complete web application that manages employees from joining to resignation with structured workflows, backend support, and a clean admin experience.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about">
+      <div class="container founder-card reveal">
+        <div><p class="eyebrow">Founder</p><h2>Built by Santhosh for brands that care about first impressions.</h2><p>I believe a website should feel like a premium salesperson: fast, sharp, persuasive, and always available. SantWeb exists to give growing businesses that level of digital presence without bloated agency friction.</p></div>
+        <div class="profile-orb"><span>S</span><strong>Full-stack craft</strong><small>UI/UX • FastAPI • Motion</small></div>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">FAQ</p><h2>Sharp answers before we start.</h2></div>
+        <div class="accordion">
+          <button class="faq-item reveal">How fast can you launch?<span>Most starter and business websites launch in 7 to 21 days depending on scope.</span></button>
+          <button class="faq-item reveal">Do you build backend systems?<span>Yes. SantWeb builds FastAPI backends, PostgreSQL databases, dashboards, and APIs.</span></button>
+          <button class="faq-item reveal">Will it work on mobile?<span>Every build is mobile-first, responsive, fast, and conversion-focused.</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="section-head reveal"><p class="eyebrow">Book a build</p><h2>Tell us what you want your website to do for the business.</h2><p>Short, clear, and practical. We will respond with the best next step.</p></div>
+        <form class="contact-form reveal" id="contactForm">
+          <input name="name" placeholder="Name" required minlength="2">
+          <input name="email" type="email" placeholder="Email" required>
+          <input name="business_name" placeholder="Business name">
+          <select name="project_type" required><option value="">Project type</option><option>Business Website</option><option>Landing Page</option><option>Portfolio Website</option><option>Admin Dashboard</option></select>
+          <select name="budget" required><option value="">Budget</option><option>₹2,999</option><option>₹7,999</option><option>₹19,999</option></select>
+          <textarea name="message" placeholder="What are you building?" required minlength="10"></textarea>
+          <button class="btn btn-primary" type="submit">Send Inquiry</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a class="brand" href="#home"><span class="brand-mark">S</span>SantWeb</a><p>Websites that grow businesses.</p></div>
+      <div><h4>Explore</h4><a href="#services">Services</a><a href="#portfolio">Projects</a><a href="#pricing">Pricing</a></div>
+      <div><h4>Social</h4><a href="#">LinkedIn</a><a href="#">Instagram</a><a href="#">GitHub</a></div>
+    </div>
+    <p class="copyright">© 2026 SantWeb. Crafted for premium business growth.</p>
+  </footer>
+
+  <div class="modal" id="projectModal" aria-hidden="true"><div class="modal-card"><button id="closeModal" aria-label="Close">×</button><div id="modalContent"></div></div></div>
+  <script src="js/theme.js"></script>
+  <script src="js/portfolio.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
